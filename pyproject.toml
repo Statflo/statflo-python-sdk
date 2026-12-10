@@ -1,6 +1,6 @@
 [project]
 name = "statflo_python_sdk"
-version = "4.1.223"
+version = "4.1.230"
 description = "Statflo API"
 authors = [
   {name = "OpenAPI Generator Community",email = "team@openapitools.org"},
