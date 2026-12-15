@@ -48,7 +48,6 @@ Name | Type | Description | Notes
 **preferred_carrier_id** | **int** |  | [optional] 
 **old_ban** | **str** |  | [optional] 
 **customer_business_unit_customer_id** | **str** |  | [optional] 
-**brand_id** | **int** |  | [optional] 
 **seat_type** | **str** |  | [optional] 
 **rpt_bu** | **str** |  | [optional] 
 **record_owned** | **bool** |  | [optional] [default to True]

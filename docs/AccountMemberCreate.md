@@ -63,6 +63,8 @@ Name | Type | Description | Notes
 **subscriber_id** | **str** |  | [optional] 
 **port_in_carrier_id** | **int** |  | [optional] 
 **port_in_carrier_name** | **str** |  | [optional] 
+**created_at** | **datetime** |  | [optional] 
+**date_updated** | **datetime** |  | [optional] 
 
 ## Example
 

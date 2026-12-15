@@ -5,6 +5,7 @@ from statflo_python_sdk.api.account_api import AccountApi
 from statflo_python_sdk.api.account_action_api import AccountActionApi
 from statflo_python_sdk.api.account_contact_metadata_api import AccountContactMetadataApi
 from statflo_python_sdk.api.account_credential_api import AccountCredentialApi
+from statflo_python_sdk.api.account_external_id_api import AccountExternalIdApi
 from statflo_python_sdk.api.account_member_api import AccountMemberApi
 from statflo_python_sdk.api.account_number_api import AccountNumberApi
 from statflo_python_sdk.api.appointment_api import AppointmentApi
@@ -43,7 +44,9 @@ from statflo_python_sdk.api.location_api import LocationApi
 from statflo_python_sdk.api.location_external_id_api import LocationExternalIdApi
 from statflo_python_sdk.api.location_fallback_user_api import LocationFallbackUserApi
 from statflo_python_sdk.api.location_metadata_api import LocationMetadataApi
+from statflo_python_sdk.api.location_rq_info_api import LocationRqInfoApi
 from statflo_python_sdk.api.message_api import MessageApi
+from statflo_python_sdk.api.message_activity_api import MessageActivityApi
 from statflo_python_sdk.api.message_delivery_status_api import MessageDeliveryStatusApi
 from statflo_python_sdk.api.message_media_api import MessageMediaApi
 from statflo_python_sdk.api.message_template_api import MessageTemplateApi
